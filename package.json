@@ -23,7 +23,7 @@
     "@syncfusion/ej2-react-grids": "^35.1.42",
     "@syncfusion/ej2-react-inputs": "^19.4.52",
     "@syncfusion/ej2-react-kanban": "^35.1.37",
-    "@syncfusion/ej2-react-popups": "^19.4.52",
+    "@syncfusion/ej2-react-popups": "^36.1.28",
     "@syncfusion/ej2-react-richtexteditor": "^19.4.50",
     "@syncfusion/ej2-react-schedule": "^19.4.50",
     "react": "^17.0.2",
