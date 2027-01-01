@@ -24,8 +24,8 @@ importers:
         specifier: ^35.1.42
         version: 35.1.42
       '@syncfusion/ej2-react-inputs':
-        specifier: ^19.4.52
-        version: 19.4.52
+        specifier: ^36.1.30
+        version: 36.1.30
       '@syncfusion/ej2-react-kanban':
         specifier: ^35.1.37
         version: 35.1.37
@@ -1173,11 +1173,18 @@ packages:
     resolution: {integrity: sha512-pg4WMFGbZJ9XoGr7ecBQ4+afWeVh1s0nckwqa1fFe1PK48Szg/gV5rEFXygFsHfratparBVAJogAd8WrWv3pYg==}
     hasBin: true
 
+  '@syncfusion/ej2-base@36.1.28':
+    resolution: {integrity: sha512-oM7IQ8IMJ+ztLv2kGSTxDGVxaN3aaNiOQl0F/ZsGg1CkGIm4lNoI/e1sFTPgdiAM2vBfn5vuUkR6qERTy9Lx5g==}
+    hasBin: true
+
   '@syncfusion/ej2-buttons@19.4.55':
     resolution: {integrity: sha512-Ebvh5GfvOEQaB51EI6a9Cfrmkfmu9gbPeRmLPkXZPEokUSxIqyCP216Nm8NlOeEK3EbPxrOy/L1X9m1nOBM40Q==}
 
   '@syncfusion/ej2-buttons@35.1.41':
     resolution: {integrity: sha512-Mg9+SRuXzGi3OyRlX8MNZFew2fRWsV8k7+PWNRKDV4fF4kvcIay/On3C9nKPWZxYvwG/GcVhOMqEIRMsM4Sb6g==}
+
+  '@syncfusion/ej2-buttons@36.1.30':
+    resolution: {integrity: sha512-kh2qKv4uAzMwLnHbz2cvHrMUlJx61purCYo0q9piyaGqJ1RiDxmzCojVXgOrTb6zp2S8ycgNC0FRZtttIbFAKQ==}
 
   '@syncfusion/ej2-calendars@19.4.56':
     resolution: {integrity: sha512-QeBsu2OgJF4ZIRjP4H5U27Ge5nTAYC77r4wo4udb7Z8qTQzuhH/J0b6Jj3g3ptxGUUjzLDOL7OpONRnsXzC3JA==}
@@ -1251,6 +1258,9 @@ packages:
   '@syncfusion/ej2-icons@35.1.37':
     resolution: {integrity: sha512-D7LC3O2OI2Ugc/DLShHvhoEPBEZCT9hj49PjV30CxfJ8ZyVR+EWl/GC3b1q1xMKLiB7ZhDrXBoZgq5mJaeVZuw==}
 
+  '@syncfusion/ej2-icons@36.1.28':
+    resolution: {integrity: sha512-QjeUmGjVdZpB/6foANoQanPC8r3hq7u7zUC68MvaXESrVShOuSZq/z/DjbqrydvWCaovt2AedliHbuGHvQHFbw==}
+
   '@syncfusion/ej2-inplace-editor@19.4.52':
     resolution: {integrity: sha512-4FXuU3EX+PyQrTUGp5Nkfi1DeyrRpWYChEMILX9UzSMIRycEHRbCTEs+7RLPUxiN08Jl2B++wOJ1WeFFOYPJRQ==}
 
@@ -1259,6 +1269,9 @@ packages:
 
   '@syncfusion/ej2-inputs@35.1.43':
     resolution: {integrity: sha512-wyHVpSEBP6Aaxp3dENOiTswFC3ouSBRujTPLM0suL7q/ac8KPiHV9tCE5IdA5Ws8tJ1JCRDQ7nAP63O21XSUEg==}
+
+  '@syncfusion/ej2-inputs@36.1.30':
+    resolution: {integrity: sha512-BrB92usGNoUO4roSZFVFxvl1IHt/Vnl+MQZGpOP0U0S3uw3sPWBEy+6lDSsIZ8SiF7qb8kH6YaSv90UNjrUF9w==}
 
   '@syncfusion/ej2-kanban@19.4.52':
     resolution: {integrity: sha512-4hZoBBikGe2GWNaZhKLAe68owJ77L70rodiA7MAOS/5WC8mUyhCaJiVrvsTLoVkhdBS/Hy37VuqeQaU3HjQrmQ==}
@@ -1317,6 +1330,9 @@ packages:
   '@syncfusion/ej2-popups@35.1.42':
     resolution: {integrity: sha512-52kqHbVU0TvyLrGvZU7b9jQTWH+cYaP83qblDu/uhNpVoroBLxl6ShCLzT4qq8dfGPYzPfr9setFMQbmZ0cUTg==}
 
+  '@syncfusion/ej2-popups@36.1.28':
+    resolution: {integrity: sha512-eOpvT0b9pul7G7WCVmHj9Gsc8vFcVNs0rXQXlI5nyNIzCZ9gbX65jicoi1zOCibcaGGX4Jc8Xtz3BqAIq5Vqaw==}
+
   '@syncfusion/ej2-progressbar@19.4.55':
     resolution: {integrity: sha512-+SBrL4iAyncUQY8wzzifMrQ2CGkiv8DeBoZdf9K5ispfLJlBJM+cfUAJvhnBZ1sVUjDQcO8DEL21AWIcfZQdfg==}
 
@@ -1332,6 +1348,9 @@ packages:
   '@syncfusion/ej2-react-base@35.1.37':
     resolution: {integrity: sha512-/XPO66tY2Hzcy9ukCHQav+NXDKQNP4omFhzqJ12bwLo4fauHec299j9prYcLNvC7W2Gh93asqIoOZ5ryQ94PJw==}
 
+  '@syncfusion/ej2-react-base@36.1.28':
+    resolution: {integrity: sha512-P4P0UDFXzolV2/HtVA7K6qRkTG9ektaoRBIxXUr9Ip7qVO4VlYKHl1Ba8fT+gKi/koNUZjIzpH/knV5xm93T6g==}
+
   '@syncfusion/ej2-react-calendars@19.4.56':
     resolution: {integrity: sha512-o5bNc+hct5Jj/8CwvflYxUExddP0gkXpNsXNw3iGu2GCTGEnZ/Xb6OVXv8ammrCcB/Ck8vEliNTOKAEqdMLslA==}
 
@@ -1344,8 +1363,8 @@ packages:
   '@syncfusion/ej2-react-grids@35.1.42':
     resolution: {integrity: sha512-dUEdmi56ZeMpTDEUX9SrXcJKzbJ4N1iwCq9xB6A8DRMPRg1d98clE8oq4fEI9gBosG20Rck4TcXJD/RTWPEy8Q==}
 
-  '@syncfusion/ej2-react-inputs@19.4.52':
-    resolution: {integrity: sha512-ib+YUSOwEobysJPn/vDjhvDs3S8QvMEZtywVgPhAtiPoK8UZtM5YOl9Ejpp422wCFA5U2vXzBeGoK6Wamm9S9Q==}
+  '@syncfusion/ej2-react-inputs@36.1.30':
+    resolution: {integrity: sha512-Y2/+7dY98SdtUBJ0GzVxQG4To13+L6CG/1lCFyHUWFXiYQ1djrYzdG5S4ZJHGl/HRMx2Ar8NqaMafxAPAkmdLQ==}
 
   '@syncfusion/ej2-react-kanban@35.1.37':
     resolution: {integrity: sha512-ricIDTG3V1QRZiQphZ5w/PRxTo7Fx5XaoEr0rpU0bGo1W6qA/rvkdnhsAl9tVlG3kI+kQPPQnCgJCky4ow9/0w==}
@@ -1370,6 +1389,9 @@ packages:
 
   '@syncfusion/ej2-splitbuttons@35.1.37':
     resolution: {integrity: sha512-whjKUf7p9grTtDxssx4s2u9gYDysiRHBn658dj6oRMKoYAECdaw5H/WEIcqKoxA6B1hJyUHZ8GE1SbWdV7eSVw==}
+
+  '@syncfusion/ej2-splitbuttons@36.1.28':
+    resolution: {integrity: sha512-MXADbXIuHfSNVHnlN3ciXtH3Gava2ygc88g0tx2wBzyfQ3BCEnIKry3ZSMDvxQM9uFYgLJIwVk7yER2C2UfL7Q==}
 
   '@syncfusion/ej2-spreadsheet@19.4.56':
     resolution: {integrity: sha512-McPIwvVkhPvqf53RlBgurBYUxEvS6aPJCeerE7iZ8n8XKL1GyXpeCFzOqq25brJobnVeZgIRqOvIjXZub7tFuQ==}
@@ -7247,6 +7269,10 @@ snapshots:
     dependencies:
       '@syncfusion/ej2-icons': 35.1.37
 
+  '@syncfusion/ej2-base@36.1.28':
+    dependencies:
+      '@syncfusion/ej2-icons': 36.1.28
+
   '@syncfusion/ej2-buttons@19.4.55':
     dependencies:
       '@syncfusion/ej2-base': 19.4.52
@@ -7254,6 +7280,10 @@ snapshots:
   '@syncfusion/ej2-buttons@35.1.41':
     dependencies:
       '@syncfusion/ej2-base': 35.1.37
+
+  '@syncfusion/ej2-buttons@36.1.30':
+    dependencies:
+      '@syncfusion/ej2-base': 36.1.28
 
   '@syncfusion/ej2-calendars@19.4.56':
     dependencies:
@@ -7444,6 +7474,8 @@ snapshots:
 
   '@syncfusion/ej2-icons@35.1.37': {}
 
+  '@syncfusion/ej2-icons@36.1.28': {}
+
   '@syncfusion/ej2-inplace-editor@19.4.52':
     dependencies:
       '@syncfusion/ej2-base': 19.4.52
@@ -7471,6 +7503,13 @@ snapshots:
       '@syncfusion/ej2-buttons': 35.1.41
       '@syncfusion/ej2-popups': 35.1.42
       '@syncfusion/ej2-splitbuttons': 35.1.37
+
+  '@syncfusion/ej2-inputs@36.1.30':
+    dependencies:
+      '@syncfusion/ej2-base': 36.1.28
+      '@syncfusion/ej2-buttons': 36.1.30
+      '@syncfusion/ej2-popups': 36.1.28
+      '@syncfusion/ej2-splitbuttons': 36.1.28
 
   '@syncfusion/ej2-kanban@19.4.52':
     dependencies:
@@ -7628,6 +7667,11 @@ snapshots:
       '@syncfusion/ej2-base': 35.1.37
       '@syncfusion/ej2-buttons': 35.1.41
 
+  '@syncfusion/ej2-popups@36.1.28':
+    dependencies:
+      '@syncfusion/ej2-base': 36.1.28
+      '@syncfusion/ej2-buttons': 36.1.30
+
   '@syncfusion/ej2-progressbar@19.4.55':
     dependencies:
       '@syncfusion/ej2-base': 19.4.52
@@ -7660,6 +7704,10 @@ snapshots:
     dependencies:
       '@syncfusion/ej2-base': 35.1.37
 
+  '@syncfusion/ej2-react-base@36.1.28':
+    dependencies:
+      '@syncfusion/ej2-base': 36.1.28
+
   '@syncfusion/ej2-react-calendars@19.4.56':
     dependencies:
       '@syncfusion/ej2-base': 19.4.52
@@ -7684,11 +7732,11 @@ snapshots:
       '@syncfusion/ej2-grids': 35.1.42
       '@syncfusion/ej2-react-base': 35.1.37
 
-  '@syncfusion/ej2-react-inputs@19.4.52':
+  '@syncfusion/ej2-react-inputs@36.1.30':
     dependencies:
-      '@syncfusion/ej2-base': 19.4.52
-      '@syncfusion/ej2-inputs': 19.4.52
-      '@syncfusion/ej2-react-base': 19.4.56
+      '@syncfusion/ej2-base': 36.1.28
+      '@syncfusion/ej2-inputs': 36.1.30
+      '@syncfusion/ej2-react-base': 36.1.28
 
   '@syncfusion/ej2-react-kanban@35.1.37':
     dependencies:
@@ -7746,6 +7794,11 @@ snapshots:
     dependencies:
       '@syncfusion/ej2-base': 35.1.37
       '@syncfusion/ej2-popups': 35.1.42
+
+  '@syncfusion/ej2-splitbuttons@36.1.28':
+    dependencies:
+      '@syncfusion/ej2-base': 36.1.28
+      '@syncfusion/ej2-popups': 36.1.28
 
   '@syncfusion/ej2-spreadsheet@19.4.56':
     dependencies:
